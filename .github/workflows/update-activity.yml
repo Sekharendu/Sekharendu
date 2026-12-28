@@ -1,20 +1,20 @@
-name: Update activity graph
+name: Update profile
 
 on:
   schedule:
-    - cron: '17 1 * * *'
+    - cron: '17 1 * * *' # 6:47 am in Kolkata
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - scripts/update-activity.mjs
+      - design/paper/*.mjs
       - .github/workflows/update-activity.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: activity-graph
+  group: update-profile
   cancel-in-progress: false
 
 jobs:
@@ -25,17 +25,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Generate graph from GitHub contributions
-        run: node scripts/update-activity.mjs
+      # A script that fails leaves its old output alone. The other steps still run,
+      # and the job is still marked as failed so the problem is visible.
+      - name: Activity chart
+        if: ${{ !cancelled() }}
+        run: node design/paper/update-activity.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit updated graph
+      - name: Currently working on
+        if: ${{ !cancelled() }}
+        run: node design/paper/update-status.mjs README.md
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit what changed
+        if: ${{ !cancelled() }}
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/github-activity.svg
+          git add design/paper/activity.svg design/paper/activity-phone.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "Update activity graph"
+            git commit -m "Update profile"
             git pull --rebase origin main
             git push
           fi

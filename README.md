@@ -1,96 +1,92 @@
-<!--
-<p align="center">
-  <img
-    src="./assets/banner.gif"
-    alt="Sekharendu Dey"
-    width="100%"
-  />
-</p>
--->
-
-# Hi, I’m Sekharendu👋
-
-<!-- <p><img src="./assets/about/about.svg?v=2" alt="~/about $" width="96" height="20" align="absmiddle" /> I'm a software engineer working primarily with TypeScript, Node.js, and React, building backend services, APIs, and web applications.</p>
-
-<p><img src="./assets/about/focus.svg?v=2" alt="~/focus $" width="96" height="20" align="absmiddle" /> More recently, I've been putting a lot of my time into LLM integrations, from context management and tool calling to retries, fallback routing, and evaluation.</p>
-
-<p><img src="./assets/about/journey.svg?v=2" alt="~/journey $" width="96" height="20" align="absmiddle" /> I've built and worked on production systems, plus building and maintaining open-source projects has been part of the journey too.</p> -->
-
-<!--&gt; `~/about $` building backends, APIs, and web apps with TypeScript, Node.js, and React
-
-&gt; `~/currently $` working on LLM integrations, context management, tool calling, retries, fallback routing, and evaluation
-
-&gt; `~/elsewhere $` worked on production systems and built and maintained open-source projects along the way -->
-
-<p>
-&gt; <code>~/about $</code> building backends, APIs, and web apps with TypeScript, Node.js, and React<br>
-&gt; <code>~/currently $</code> working on LLM integrations, context management, tool calling, retries, fallback routing, and evaluation<br>
-&gt; <code>~/elsewhere $</code> worked on production systems and built and maintained open-source projects along the way
-</p>
+<p align="center"><img src="design/paper/banner.jpg" width="100%" alt="Sekharendu Dey, backend and AI systems engineer, Kolkata, India. Title set over a black and white photograph of the Carina Nebula."></p>
 
 <p align="center">
-  <a href="https://www.sekharendudey.com/" title="Portfolio"><img src="./assets/social/portfolio.svg" alt="Portfolio" width="60" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/sekharendu-dey/" title="LinkedIn"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="60" /></a>
-  &nbsp;
-  <a href="https://x.com/Sekharendu60107" title="X"><img src="./assets/social/x.svg" alt="X" width="60" /></a>
-  &nbsp;
-  <a href="mailto:sekharendudey12@gmail.com" title="Email"><img src="./assets/social/email.svg" alt="Email" width="60" /></a>
+  <a href="https://www.sekharendudey.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/website-dark.svg"><img src="design/paper/buttons/website-light.svg" height="36" alt="Website"></picture></a>
+  <a href="https://www.linkedin.com/in/sekharendu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/linkedin-dark.svg"><img src="design/paper/buttons/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+  <a href="https://x.com/Sekharendu60107"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/x-dark.svg"><img src="design/paper/buttons/x-light.svg" height="36" alt="X"></picture></a>
+  <a href="https://dev.to/sekharendu_dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/dev-dark.svg"><img src="design/paper/buttons/dev-light.svg" height="36" alt="DEV"></picture></a>
+  <a href="mailto:sekharendudey12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/email-dark.svg"><img src="design/paper/buttons/email-light.svg" height="36" alt="Email"></picture></a>
+  <a href="https://cal.com/sekharendu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/call-dark.svg"><img src="design/paper/buttons/call-light.svg" height="36" alt="Book a call"></picture></a>
 </p>
 
-## Selected work
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/abstract-dark.svg"><img src="design/paper/headings/abstract-light.svg" height="38" alt="Abstract"></picture></h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sekharendu/LocalCortex">LocalCortex</a></h3>
-      <ul>
-        <li>A RAG app that runs locally on the machine without any API callout or GPU in the loop.</li>
-        <li>Finds relevant passages and answers with sources and conversation memory.</li>
-        <li>Made retrieval, follow-ups, and refusals more reliable through repeated testing and improvements.</li>
-        <li>Tested it hard: <strong>105/113 retrieval hits</strong> and <strong>61/62 correct answers</strong>.</li>
-      </ul>
-      <p><a href="https://sekharendu.github.io/LocalCortex/">Project page →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sekharendu/Agnost-AI-Adapter">Agnost AI Adapter</a></h3>
-      <ul>
-        <li>An observability adapter wrapping <strong>4 AI SDKs</strong>.</li>
-        <li>Wraps existing SDK calls, captures what happened, and sends telemetry to Agnost in the background.</li>
-        <li>Used drop-in wrappers and JavaScript Proxies.</li>
-        <li>Ran <strong>48 automated tests</strong>, covering <strong>29 unit</strong> and <strong>19 end-to-end</strong> scenarios.</li>
-      </ul>
-      <p><a href="https://www.npmjs.com/package/agnost-ai-adapter">View on npm →</a></p>
-    </td>
-  </tr>
-</table>
+<img src="design/paper/spacewalk.jpg" align="right" width="38%" alt="An astronaut floating free above the Earth, with no tether.">
 
-## Currently building
+I build backends, APIs and web applications, mostly in TypeScript, Node.js and React. My current work is on language-model systems: managing context, calling tools, retrying, falling back to another provider, and measuring whether any of it helped.
 
-### [StreamMind](https://github.com/Sekharendu/StreamMind)
+I like systems that keep working when a part of them fails, and claims that come with a number attached. The three projects below are open source.
 
-AI backend that provides a unified layer for LLMs, streaming, RAG, agents, memory, observability, and multi-provider resilience.
+<!-- status:start (this line is rewritten by update-status.mjs) -->
+<em>Currently working on</em> [LocalCortex](https://github.com/Sekharendu/LocalCortex). Last public commit: 26 December 2026.
+<!-- status:end -->
 
-## Toolbox
+<sub><em><b>Figure 1.</b> Untethered: an astronaut working with no line back to the ship.</em></sub>
 
-<p align="center">
-  <img src="./assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="48" /> <img src="./assets/tools/typescript.svg" alt="TypeScript" title="TypeScript" width="48" /> <img src="./assets/tools/python.svg" alt="Python" title="Python" width="48" /> <img src="./assets/tools/nodejs.svg" alt="Node.js" title="Node.js" width="48" /> <img src="./assets/tools/express.svg" alt="Express" title="Express" width="48" /> <img src="./assets/tools/fastify.svg" alt="Fastify" title="Fastify" width="48" /> <img src="./assets/tools/react.svg" alt="React" title="React" width="48" /> <img src="./assets/tools/rest-api.svg" alt="REST APIs" title="REST APIs" width="48" /> <img src="./assets/tools/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" /> <img src="./assets/tools/git.svg" alt="Git" title="Git" width="48" /> <img src="./assets/tools/docker.svg" alt="Docker" title="Docker" width="48" /> <img src="./assets/tools/redis.svg" alt="Redis" title="Redis" width="48" />
-</p>
+<br clear="both">
 
-## Writing
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/trajectory-dark.svg"><img src="design/paper/headings/trajectory-light.svg" height="38" alt="Trajectory"></picture></h2>
 
-- **[What 113 eval questions taught me building a fully local RAG](https://dev.to/sekharendu_dey/what-113-eval-questions-taught-me-building-a-fully-local-rag-1923)**: lessons from testing retrieval, follow-ups, and refusals in LocalCortex.
-- **[Chunking: Getting the First Cut Right](https://www.sekharendudey.com/#blogs)**: choosing a chunking strategy for RAG.
-- **[Measuring Before Painting: Why My Dropdown Needed useLayoutEffect](https://www.sekharendudey.com/#blogs)**: fixing viewport-aware menu positioning in a custom editor.
+<picture><source media="(max-width: 600px)" srcset="design/paper/trajectory-phone.png"><img src="design/paper/trajectory.png" width="100%" alt="A flight path that circles a planet four times, then leaves it. 2021 to 2025: B.Tech, Computer Science and Business Systems, Techno Main Salt Lake. April 2025: Apprentice at CloudKaptan, loan payouts for a fintech client, over $10 million a quarter. September 2025: Software Engineer at CloudKaptan, a language-model layer with retries and fallback, and exports made 65% faster. 2026: LocalCortex, open source, private document search."></picture>
 
-I share engineering notes and project progress on [X](https://x.com/Sekharendu60107) and [dev.to](https://dev.to/sekharendu_dey/).
+<p align="center"><sub><em><b>Figure 2.</b> Four orbits for the four years of my degree, then the work that followed. Not to scale.</em></sub></p>
 
-## GitHub activity
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/selected-work-dark.svg"><img src="design/paper/headings/selected-work-light.svg" height="38" alt="Selected work"></picture></h2>
 
-[![Four months of Sekharendu’s GitHub activity](./assets/github-activity.svg)](https://github.com/Sekharendu?tab=overview)
+<img src="design/paper/localcortex.jpg" align="left" width="200" alt="The black hole in galaxy M87. The dark centre is labelled your files stay here, the bright ring is labelled only the needed passages leave.">
 
-<p align="center">
-  <a href="mailto:sekharendudey12@gmail.com">Email me</a>
-  &nbsp;·&nbsp;
-  <a href="https://cal.com/sekharendu-dey">Book a call</a>
-</p>
+### [LocalCortex](https://github.com/Sekharendu/LocalCortex)
+
+Ask questions about your own documents and get answers with sources. Your files stay on your computer; a hosted model sees only your question, recent messages and the passages it needs.
+
+The right passage is in the top 10 results for **84.3%** of 1,580 test questions. [Try it](https://localcortex.space) · [Full results](https://localcortex.space/docs/evaluation/v2-results)
+
+<sub><em><b>Figure 3.</b> The black hole in M87, for files that stay put.</em></sub>
+
+<br clear="both">
+
+<img src="design/paper/adapter.jpg" align="right" width="200" alt="Jupiter with four moons, labelled OpenAI, Vercel AI, Mastra and Google GenAI.">
+
+### [Agnost AI Adapter](https://github.com/Sekharendu/Agnost-AI-Adapter)
+
+One observability wrapper for four AI SDKs, without changing how you call them. [Install from npm](https://www.npmjs.com/package/agnost-ai-adapter)
+
+<sub><em><b>Figure 4.</b> Jupiter and four moons, one for each SDK it wraps.</em></sub>
+
+<br clear="both"><br>
+
+<img src="design/paper/streammind.jpg" align="left" width="200" alt="A disc of gas around the young star HL Tauri, with rings labelled streaming, agents, memory and retrieval.">
+
+### [StreamMind](https://github.com/Sekharendu/StreamMind) <em>(in progress)</em>
+
+One layer over many model providers, with failover when one goes down.
+
+<sub><em><b>Figure 5.</b> HL Tauri, a star still forming, like the project.</em></sub>
+
+<br clear="both">
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/apparatus-dark.svg"><img src="design/paper/headings/apparatus-light.svg" height="38" alt="Apparatus"></picture></h2>
+
+<p align="center"><sub><em><b>Table 1.</b> The languages, frameworks and tools I work with.</em></sub></p>
+
+<picture><source media="(max-width: 600px)" srcset="design/paper/apparatus-phone.svg"><img src="design/paper/apparatus.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Backend: Node.js, Express, Fastify, REST APIs. Frontend: React. Data and search: PostgreSQL, pgvector, Qdrant, Redis, Supabase. Testing and delivery: Vitest, Docker, Git, GitHub Actions."></picture>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/activity-dark.svg"><img src="design/paper/headings/activity-light.svg" height="38" alt="Activity"></picture></h2>
+
+<picture><source media="(max-width: 600px)" srcset="design/paper/activity-phone.svg"><img src="design/paper/activity.svg" width="100%" alt="GitHub contributions per day over the last four months. Each active day is a star on a stem."></picture>
+
+<p align="center"><sub><em><b>Figure 6.</b> Four months of contributions. Each star is one active day; the higher it sits, the busier the day.</em></sub></p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/writing-dark.svg"><img src="design/paper/headings/writing-light.svg" height="38" alt="Writing"></picture></h2>
+
+\[1\] S. Dey, [What 113 eval questions taught me building a fully local RAG](https://dev.to/sekharendu_dey/what-113-eval-questions-taught-me-building-a-fully-local-rag-1923). *DEV*, 2026.
+
+\[2\] S. Dey, [Chunking: Getting the First Cut Right](https://www.sekharendudey.com/#blogs). *sekharendudey.com*.
+
+\[3\] S. Dey, [Measuring Before Painting: Why My Dropdown Needed useLayoutEffect](https://www.sekharendudey.com/#blogs). *sekharendudey.com*.
+
+<p align="center"><img src="design/paper/closing.jpg" width="100%" alt="Stars above the ridge of the Carina Nebula."></p>
+
+<p align="center"><sub><em><b>Acknowledgements.</b></em> Pictures, cropped and annotated: <a href="https://commons.wikimedia.org/w/index.php?curid=121305542">Carina Nebula</a>, NASA's James Webb Space Telescope, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, shown in black and white. <a href="https://commons.wikimedia.org/w/index.php?curid=77925953">M87</a>, Event Horizon Telescope; <a href="https://commons.wikimedia.org/w/index.php?curid=153737369">Jupiter</a>, NASA, ESA, A. Simon (GSFC); <a href="https://commons.wikimedia.org/w/index.php?curid=36643860">HL Tauri</a>, ALMA (ESO/NAOJ/NRAO); all <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://www.flickr.com/photos/47430793@N08/34942345430">Spacewalk</a>, NASA, public domain.</sub></p>
+
+<p align="center"><img src="https://count.getloli.com/@sekharendu?theme=sketch-2&darkmode=0&pixelated=0" height="44" alt="Profile view counter"><br><sub><em>Profile views</em></sub></p>
