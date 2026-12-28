@@ -1,4 +1,4 @@
-<p align="center"><img src="design/paper/banner.jpg" width="100%" alt="Sekharendu Dey, backend and AI systems engineer, Kolkata, India. Title set over a black and white photograph of the Carina Nebula."></p>
+<p align="center"><img src="design/paper/banner.jpg" width="100%" alt="Sekharendu Dey, full-stack engineer, AI systems, Kolkata, India. Title set over a black and white photograph of the Carina Nebula."></p>
 
 <p align="center">
   <a href="https://www.sekharendudey.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/website-dark.svg"><img src="design/paper/buttons/website-light.svg" height="36" alt="Website"></picture></a>
@@ -14,7 +14,7 @@
 
 <img src="design/paper/spacewalk.jpg" align="right" width="36%" alt="An astronaut floating free above the Earth, with no tether.">
 
-I build backends, APIs and web applications, mostly in TypeScript, Node.js and React. My current work is on language-model systems: managing context, calling tools, retrying, falling back to another provider, and measuring whether any of it helped.
+I build full-stack web applications, from the database and APIs to the interface, mostly in TypeScript, Node.js and React. My current work is on language-model systems: managing context, calling tools, retrying, falling back to another provider, and measuring whether any of it helped.
 
 I like systems that keep working when a part of them fails, and claims that come with a number attached. The two projects below are open source.
 
