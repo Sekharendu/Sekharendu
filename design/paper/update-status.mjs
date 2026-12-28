@@ -33,7 +33,6 @@ for (const repo of repos) {
 }
 if (!latest) throw new Error('No public commits found');
 
-const day = new Date(latest.date).toLocaleDateString('en-GB', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'long', year: 'numeric' });
-const line = `<em>Currently working on</em> [${latest.repo.name}](${latest.repo.html_url}). Last public commit: ${day}.`;
+const line = `<em>Currently working on</em> [${latest.repo.name}](${latest.repo.html_url}).`;
 writeFileSync(file, text.replace(BLOCK, (_, open, close) => open + line + close));
 console.log(line);

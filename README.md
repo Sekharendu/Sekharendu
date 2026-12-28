@@ -2,8 +2,9 @@
 
 <p align="center">
   <a href="https://www.sekharendudey.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/website-dark.svg"><img src="design/paper/buttons/website-light.svg" height="36" alt="Website"></picture></a>
+  <a href="https://drive.google.com/file/d/16MjjmkqEPBv7Xlh_WM5hP-wc5SUaYsJJ/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/resume-dark.svg"><img src="design/paper/buttons/resume-light.svg" height="36" alt="Resume"></picture></a>
   <a href="https://www.linkedin.com/in/sekharendu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/linkedin-dark.svg"><img src="design/paper/buttons/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
-  <a href="https://x.com/Sekharendu60107"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/x-dark.svg"><img src="design/paper/buttons/x-light.svg" height="36" alt="X"></picture></a>
+  <a href="https://x.com/sekharenducodes"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/x-dark.svg"><img src="design/paper/buttons/x-light.svg" height="36" alt="X"></picture></a>
   <a href="https://dev.to/sekharendu_dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/dev-dark.svg"><img src="design/paper/buttons/dev-light.svg" height="36" alt="DEV"></picture></a>
   <a href="mailto:sekharendudey12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/email-dark.svg"><img src="design/paper/buttons/email-light.svg" height="36" alt="Email"></picture></a>
   <a href="https://cal.com/sekharendu-dey"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/buttons/call-dark.svg"><img src="design/paper/buttons/call-light.svg" height="36" alt="Book a call"></picture></a>
@@ -18,7 +19,7 @@ I build backends, APIs and web applications, mostly in TypeScript, Node.js and R
 I like systems that keep working when a part of them fails, and claims that come with a number attached. The two projects below are open source.
 
 <!-- status:start (this line is rewritten by update-status.mjs) -->
-<em>Currently working on</em> [LocalCortex](https://github.com/Sekharendu/LocalCortex). Last public commit: 26 December 2026.
+<em>Currently working on</em> [LocalCortex](https://github.com/Sekharendu/LocalCortex).
 <!-- status:end -->
 
 <sub><em><b>Figure 1.</b> Untethered: an astronaut working with no line back to the ship.</em></sub>
@@ -37,18 +38,18 @@ I like systems that keep working when a part of them fails, and claims that come
 
 ### [LocalCortex](https://github.com/Sekharendu/LocalCortex)
 
-Ask your own documents and get answers with sources. The files stay on your computer.<br>
-[Website](https://localcortex.space) · [Quickstart](https://localcortex.space/docs/quickstart) · [Results](https://localcortex.space/docs/evaluation/v2-results)
+A self-hosted RAG chatbot for your own documents. Retrieval and reranking run on your machine; a hosted model writes the answer. Tested on 1,580 questions, it finds the right passage 84% of the time.<br>
+[Website](https://localcortex.space) · [Docs](https://localcortex.space/docs)
 
 <br clear="both">
 
-<sub><em><b>Figure 3.</b> LocalCortex. The right passage is in the top 10 for 84.3% of 1,580 test questions.</em></sub>
+<sub><em><b>Figure 3.</b> LocalCortex. The path of a question, from search to a sourced answer.</em></sub>
 
 <img src="design/paper/work-ledger.png" align="left" width="48%" alt="The Ledger website: Bills in your inbox. Totals on your phone, beside two phone screens showing monthly spending and an expense inbox.">
 
 ### [Ledger](https://github.com/Sekharendu/ledger-expense-tracker)
 
-An Android expense tracker that finds the bills in your Gmail and adds them up. Gmail is optional and read-only.<br>
+An Android app that turns billing emails and PDF invoices into expenses. A rule-based parser, with no LLM, reads the amount, the date and whether it was paid. Built with React Native, Supabase and Vercel.<br>
 [Website](https://ledger.sekharendudey.com) · [Download for Android](https://github.com/Sekharendu/ledger-expense-tracker/releases/latest)
 
 <br clear="both">
@@ -61,12 +62,6 @@ An Android expense tracker that finds the bills in your Gmail and adds them up. 
 
 <picture><source media="(max-width: 600px)" srcset="design/paper/apparatus-phone.svg"><img src="design/paper/apparatus.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Backend: Node.js, Express, Fastify, REST APIs. Frontend: React. Data and search: PostgreSQL, pgvector, Qdrant, Redis, Supabase. Testing and delivery: Vitest, Docker, Git, GitHub Actions."></picture>
 
-<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/activity-dark.svg"><img src="design/paper/headings/activity-light.svg" height="38" alt="Activity"></picture></h2>
-
-<picture><source media="(max-width: 600px)" srcset="design/paper/activity-phone.svg"><img src="design/paper/activity.svg" width="100%" alt="GitHub contributions per day over the last four months. Each active day is a star on a stem."></picture>
-
-<p align="center"><sub><em><b>Figure 5.</b> Four months of contributions. Each star is one active day; the higher it sits, the busier the day.</em></sub></p>
-
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/writing-dark.svg"><img src="design/paper/headings/writing-light.svg" height="38" alt="Writing"></picture></h2>
 
 \[1\] S. Dey, [What 113 eval questions taught me building a fully local RAG](https://dev.to/sekharendu_dey/what-113-eval-questions-taught-me-building-a-fully-local-rag-1923). *DEV*, 2026.
@@ -74,6 +69,12 @@ An Android expense tracker that finds the bills in your Gmail and adds them up. 
 \[2\] S. Dey, [Chunking: Getting the First Cut Right](https://www.sekharendudey.com/#blogs). *sekharendudey.com*.
 
 \[3\] S. Dey, [Measuring Before Painting: Why My Dropdown Needed useLayoutEffect](https://www.sekharendudey.com/#blogs). *sekharendudey.com*.
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/activity-dark.svg"><img src="design/paper/headings/activity-light.svg" height="38" alt="Activity"></picture></h2>
+
+<picture><source media="(max-width: 600px)" srcset="design/paper/activity-phone.svg"><img src="design/paper/activity.svg" width="100%" alt="GitHub contributions per day over the last four months. Each active day is a star on a stem."></picture>
+
+<p align="center"><sub><em><b>Figure 5.</b> Four months of contributions. Each star is one active day; the higher it sits, the busier the day.</em></sub></p>
 
 <p align="center"><img src="design/paper/closing.jpg" width="100%" alt="Stars above the ridge of the Carina Nebula."></p>
 
