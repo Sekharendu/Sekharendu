@@ -15,7 +15,7 @@
 
 I build backends, APIs and web applications, mostly in TypeScript, Node.js and React. My current work is on language-model systems: managing context, calling tools, retrying, falling back to another provider, and measuring whether any of it helped.
 
-I like systems that keep working when a part of them fails, and claims that come with a number attached. The three projects below are open source.
+I like systems that keep working when a part of them fails, and claims that come with a number attached. The two projects below are open source.
 
 <!-- status:start (this line is rewritten by update-status.mjs) -->
 <em>Currently working on</em> [LocalCortex](https://github.com/Sekharendu/LocalCortex). Last public commit: 26 December 2026.
@@ -33,37 +33,27 @@ I like systems that keep working when a part of them fails, and claims that come
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/selected-work-dark.svg"><img src="design/paper/headings/selected-work-light.svg" height="38" alt="Selected work"></picture></h2>
 
-<img src="design/paper/localcortex.jpg" align="left" width="200" alt="The black hole in galaxy M87. The dark centre is labelled your files stay here, the bright ring is labelled only the needed passages leave.">
+<img src="design/paper/work-localcortex.png" align="left" width="48%" alt="The path of a question through LocalCortex. Embedding, search, a relevance gate, reranking and context happen on your machine; the answer is written on Cloudflare Workers AI and comes back.">
 
 ### [LocalCortex](https://github.com/Sekharendu/LocalCortex)
 
-Ask questions about your own documents and get answers with sources. Your files stay on your computer; a hosted model sees only your question, recent messages and the passages it needs.
-
-The right passage is in the top 10 results for **84.3%** of 1,580 test questions. [Try it](https://localcortex.space) · [Full results](https://localcortex.space/docs/evaluation/v2-results)
-
-<br clear="both">
-
-<sub><em><b>Figure 3.</b> The black hole in M87, for files that stay put.</em></sub>
-
-<img src="design/paper/adapter.jpg" align="left" width="200" alt="Jupiter with four moons, labelled OpenAI, Vercel AI, Mastra and Google GenAI.">
-
-### [Agnost AI Adapter](https://github.com/Sekharendu/Agnost-AI-Adapter)
-
-One observability wrapper for four AI SDKs, without changing how you call them. [Install from npm](https://www.npmjs.com/package/agnost-ai-adapter)
+Ask your own documents and get answers with sources. The files stay on your computer.<br>
+[Website](https://localcortex.space) · [Quickstart](https://localcortex.space/docs/quickstart) · [Results](https://localcortex.space/docs/evaluation/v2-results)
 
 <br clear="both">
 
-<sub><em><b>Figure 4.</b> Jupiter and four moons, one for each SDK it wraps.</em></sub>
+<sub><em><b>Figure 3.</b> LocalCortex. The right passage is in the top 10 for 84.3% of 1,580 test questions.</em></sub>
 
-<img src="design/paper/streammind.jpg" align="left" width="200" alt="A disc of gas around the young star HL Tauri, with rings labelled streaming, agents, memory and retrieval.">
+<img src="design/paper/work-ledger.png" align="left" width="48%" alt="The Ledger website: Bills in your inbox. Totals on your phone, beside two phone screens showing monthly spending and an expense inbox.">
 
-### [StreamMind](https://github.com/Sekharendu/StreamMind) <em>(in progress)</em>
+### [Ledger](https://github.com/Sekharendu/ledger-expense-tracker)
 
-One layer over many model providers, with failover when one goes down.
+An Android expense tracker that finds the bills in your Gmail and adds them up. Gmail is optional and read-only.<br>
+[Website](https://ledger.sekharendudey.com) · [Download for Android](https://github.com/Sekharendu/ledger-expense-tracker/releases/latest)
 
 <br clear="both">
 
-<sub><em><b>Figure 5.</b> HL Tauri, a star still forming, like the project.</em></sub>
+<sub><em><b>Figure 4.</b> Ledger. Anything it is unsure of waits for your review.</em></sub>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/apparatus-dark.svg"><img src="design/paper/headings/apparatus-light.svg" height="38" alt="Apparatus"></picture></h2>
 
@@ -75,7 +65,7 @@ One layer over many model providers, with failover when one goes down.
 
 <picture><source media="(max-width: 600px)" srcset="design/paper/activity-phone.svg"><img src="design/paper/activity.svg" width="100%" alt="GitHub contributions per day over the last four months. Each active day is a star on a stem."></picture>
 
-<p align="center"><sub><em><b>Figure 6.</b> Four months of contributions. Each star is one active day; the higher it sits, the busier the day.</em></sub></p>
+<p align="center"><sub><em><b>Figure 5.</b> Four months of contributions. Each star is one active day; the higher it sits, the busier the day.</em></sub></p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/writing-dark.svg"><img src="design/paper/headings/writing-light.svg" height="38" alt="Writing"></picture></h2>
 
@@ -87,6 +77,6 @@ One layer over many model providers, with failover when one goes down.
 
 <p align="center"><img src="design/paper/closing.jpg" width="100%" alt="Stars above the ridge of the Carina Nebula."></p>
 
-<p align="center"><sub><em><b>Acknowledgements.</b></em> Pictures, cropped and annotated: <a href="https://commons.wikimedia.org/w/index.php?curid=121305542">Carina Nebula</a>, NASA's James Webb Space Telescope, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, shown in black and white. <a href="https://commons.wikimedia.org/w/index.php?curid=77925953">M87</a>, Event Horizon Telescope; <a href="https://commons.wikimedia.org/w/index.php?curid=153737369">Jupiter</a>, NASA, ESA, A. Simon (GSFC); <a href="https://commons.wikimedia.org/w/index.php?curid=36643860">HL Tauri</a>, ALMA (ESO/NAOJ/NRAO); all <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://www.flickr.com/photos/47430793@N08/34942345430">Spacewalk</a>, NASA, public domain.</sub></p>
+<p align="center"><sub><em><b>Acknowledgements.</b></em> Pictures, cropped and annotated: <a href="https://commons.wikimedia.org/w/index.php?curid=121305542">Carina Nebula</a>, NASA's James Webb Space Telescope, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, shown in black and white. <a href="https://www.flickr.com/photos/47430793@N08/34942345430">Spacewalk</a>, NASA, public domain.</sub></p>
 
 <p align="center"><img src="https://count.getloli.com/@sekharendu?theme=sketch-2&darkmode=0&pixelated=0" height="44" alt="Profile view counter"><br><sub><em>Profile views</em></sub></p>
