@@ -11,7 +11,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/abstract-dark.svg"><img src="design/paper/headings/abstract-light.svg" height="38" alt="Abstract"></picture></h2>
 
-<img src="design/paper/spacewalk.jpg" align="right" width="38%" alt="An astronaut floating free above the Earth, with no tether.">
+<img src="design/paper/spacewalk.jpg" align="right" width="36%" alt="An astronaut floating free above the Earth, with no tether.">
 
 I build backends, APIs and web applications, mostly in TypeScript, Node.js and React. My current work is on language-model systems: managing context, calling tools, retrying, falling back to another provider, and measuring whether any of it helped.
 
@@ -29,7 +29,7 @@ I like systems that keep working when a part of them fails, and claims that come
 
 <picture><source media="(max-width: 600px)" srcset="design/paper/trajectory-phone.png"><img src="design/paper/trajectory.png" width="100%" alt="A flight path that circles a planet four times, then leaves it. 2021 to 2025: B.Tech, Computer Science and Business Systems, Techno Main Salt Lake. April 2025: Apprentice at CloudKaptan, loan payouts for a fintech client, over $10 million a quarter. September 2025: Software Engineer at CloudKaptan, a language-model layer with retries and fallback, and exports made 65% faster. 2026: LocalCortex, open source, private document search."></picture>
 
-<p align="center"><sub><em><b>Figure 2.</b> Four orbits for the four years of my degree, then the work that followed. Not to scale.</em></sub></p>
+<p align="center"><sub><em><b>Figure 2.</b> From a computer science degree to building AI systems.</em></sub></p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/selected-work-dark.svg"><img src="design/paper/headings/selected-work-light.svg" height="38" alt="Selected work"></picture></h2>
 
@@ -41,19 +41,19 @@ Ask questions about your own documents and get answers with sources. Your files 
 
 The right passage is in the top 10 results for **84.3%** of 1,580 test questions. [Try it](https://localcortex.space) · [Full results](https://localcortex.space/docs/evaluation/v2-results)
 
-<sub><em><b>Figure 3.</b> The black hole in M87, for files that stay put.</em></sub>
-
 <br clear="both">
 
-<img src="design/paper/adapter.jpg" align="right" width="200" alt="Jupiter with four moons, labelled OpenAI, Vercel AI, Mastra and Google GenAI.">
+<sub><em><b>Figure 3.</b> The black hole in M87, for files that stay put.</em></sub>
+
+<img src="design/paper/adapter.jpg" align="left" width="200" alt="Jupiter with four moons, labelled OpenAI, Vercel AI, Mastra and Google GenAI.">
 
 ### [Agnost AI Adapter](https://github.com/Sekharendu/Agnost-AI-Adapter)
 
 One observability wrapper for four AI SDKs, without changing how you call them. [Install from npm](https://www.npmjs.com/package/agnost-ai-adapter)
 
-<sub><em><b>Figure 4.</b> Jupiter and four moons, one for each SDK it wraps.</em></sub>
+<br clear="both">
 
-<br clear="both"><br>
+<sub><em><b>Figure 4.</b> Jupiter and four moons, one for each SDK it wraps.</em></sub>
 
 <img src="design/paper/streammind.jpg" align="left" width="200" alt="A disc of gas around the young star HL Tauri, with rings labelled streaming, agents, memory and retrieval.">
 
@@ -61,9 +61,9 @@ One observability wrapper for four AI SDKs, without changing how you call them. 
 
 One layer over many model providers, with failover when one goes down.
 
-<sub><em><b>Figure 5.</b> HL Tauri, a star still forming, like the project.</em></sub>
-
 <br clear="both">
+
+<sub><em><b>Figure 5.</b> HL Tauri, a star still forming, like the project.</em></sub>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/paper/headings/apparatus-dark.svg"><img src="design/paper/headings/apparatus-light.svg" height="38" alt="Apparatus"></picture></h2>
 
